@@ -1,8 +1,8 @@
-# notebootk-ai · 光屿局部修图
+# notebook-ai · 光屿局部修图
 
-[![打开局部修图](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/413hy/notebootk-ai/blob/main/Retouch.ipynb)
+[![打开局部修图](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/413hy/notebook-ai/blob/main/Retouch.ipynb)
 
-**[打开 Retouch.ipynb](https://colab.research.google.com/github/413hy/notebootk-ai/blob/main/Retouch.ipynb)** → 全部运行 → 在最后一个单元上传、拖入或粘贴图片。改字和擦除使用普通 CPU 即可，无需 HF Token。首次安装 Noto 中日韩字体和 Tesseract 中英文识别包。原生 Colab 输出区内操作，无需另开网页。
+**[打开 Retouch.ipynb](https://colab.research.google.com/github/413hy/notebook-ai/blob/main/Retouch.ipynb)** → 全部运行 → 在最后一个单元上传、拖入或粘贴图片。改字和擦除使用普通 CPU 即可，无需 HF Token。首次安装 Noto 中日韩字体和 Tesseract 中英文识别包。原生 Colab 输出区内操作，无需另开网页。
 
 ### 怎样把「春日特展」改成「夏夜集市」
 
@@ -23,9 +23,9 @@
 
 ## 旧版 · 文生图工作台
 
-[![在 Google Colab 打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/413hy/notebootk-ai/blob/main/Studio.ipynb)
+[![在 Google Colab 打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/413hy/notebook-ai/blob/main/Studio.ipynb)
 
-**[打开 Studio.ipynb](https://colab.research.google.com/github/413hy/notebootk-ai/blob/main/Studio.ipynb)** → 运行时 → 更改运行时类型 → 选 **GPU**（免费 T4 即可）→ **全部运行** → 到最后一个单元点击 **生成**。首次可直接用示例。代码都在 [notebook](Studio.ipynb) 里，使用全新标准 Colab Python GPU 运行时，不需要克隆、登录 Hugging Face 或输入密钥。
+**[打开 Studio.ipynb](https://colab.research.google.com/github/413hy/notebook-ai/blob/main/Studio.ipynb)** → 运行时 → 更改运行时类型 → 选 **GPU**（免费 T4 即可）→ **全部运行** → 到最后一个单元点击 **生成**。首次可直接用示例。代码都在 [notebook](Studio.ipynb) 里，使用全新标准 Colab Python GPU 运行时，不需要克隆、登录 Hugging Face 或输入密钥。
 
 ## 先用自动档
 
